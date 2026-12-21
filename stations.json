@@ -1,0 +1,93 @@
+[
+ {
+  "id": "feed",
+  "title": "Excavator and grizzly feed",
+  "area": "plant",
+  "text": "Alluvial material is dug by the excavator and tipped onto a grizzly bar system that separates big rocks from small. The target is to push 100 tons of material an hour onto the machine.",
+  "audio": "audio/feed.m4a",
+  "photos": [
+   "photos/hq/hq_02.jpg",
+   "photos/hq/hq_03.jpg",
+   "photos/409.jpg",
+   "photos/410.jpg",
+   "photos/412.jpg",
+   "photos/421.jpg"
+  ],
+  "duration": 30,
+  "video": "plant",
+  "t0": 0,
+  "t1": 30
+ },
+ {
+  "id": "trommel",
+  "title": "Trommel",
+  "area": "plant",
+  "text": "Material and water run through the rotating trommel. Anything small enough falls through the grid and moves on to the mats.",
+  "audio": "audio/trommel.m4a",
+  "photos": [
+   "photos/hq/hq_01.jpg",
+   "photos/hq/hq_04.jpg",
+   "photos/hq/hq_05.jpg",
+   "photos/hq/hq_06.jpg",
+   "photos/hq/hq_07.jpg",
+   "photos/376.jpg",
+   "photos/383.jpg",
+   "photos/385.jpg",
+   "photos/389.jpg"
+  ],
+  "duration": 16,
+  "video": "plant",
+  "t0": 30,
+  "t1": 46
+ },
+ {
+  "id": "mats",
+  "title": "Sluice mats",
+  "area": "plant",
+  "text": "Fine traces of mineral are caught in the mats as the water flows over them.",
+  "audio": "audio/mats.m4a",
+  "photos": [
+   "photos/72.jpg",
+   "photos/101.jpg",
+   "photos/104.jpg",
+   "photos/407.jpg"
+  ],
+  "duration": 20,
+  "video": "plant",
+  "t0": 46,
+  "t1": 66
+ },
+ {
+  "id": "nelson",
+  "title": "Concentrator and water recycling",
+  "area": "plant",
+  "text": "Water from the mats travels through pipes into the concentrator, which captures the very fine traces the mats miss. The remaining water flows into a tank to be reused.",
+  "audio": "audio/nelson.m4a",
+  "photos": [
+   "photos/398.jpg",
+   "photos/400.jpg",
+   "photos/404.jpg",
+   "photos/373.jpg"
+  ],
+  "duration": 50,
+  "video": "plant",
+  "t0": 70,
+  "t1": 120
+ },
+ {
+  "id": "stockpile",
+  "title": "Stockpile and next stage",
+  "area": "plant",
+  "text": "Concentrate builds up into a pile until it is worth processing. It then goes on to a ball mill and separation tanks to be run through the machine again.",
+  "audio": "audio/stockpile.m4a",
+  "photos": [
+   "photos/63.jpg",
+   "photos/83.jpg",
+   "photos/55.jpg"
+  ],
+  "duration": 42,
+  "video": "plant",
+  "t0": 126,
+  "t1": 168
+ }
+]
