@@ -1,1 +1,60 @@
-<!DOCTYPE html><meta charset="utf-8"><title>Aureus: visit the mine</title><meta http-equiv="refresh" content="0; url=walk3d.html"><a href="walk3d.html">Visit the mine</a>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Aureus Alliance Holdings</title>
+<meta name="description" content="Presentation version of a new Aureus website, with real photos and video of the gold plant in Kadoma.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='6' fill='%230e1633'/%3E%3Cpath d='M5 8h22L16 27z' fill='none' stroke='%23f8bd37' stroke-width='2.500'/%3E%3C/svg%3E">
+<link rel="preload" href="fonts/geist.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=202612222018">
+</head>
+<body>
+<a class="skip" href="#view">Skip to content</a>
+<p id="demo">Presentation version. Items marked <span class="s">Sample</span> are made up, and nothing can be bought here.</p>
+<header id="top">
+  <a class="logo" href="#/" aria-label="Aureus Alliance Holdings, home"><svg viewBox="0 0 40 36" aria-hidden="true"><path d="M2 3h36L20 34zM10 8h20L20 25z"/><path d="M16 12h8l-4 7z"/></svg><span>Aureus</span></a>
+  <nav id="nav" aria-label="Main"><i id="mark" aria-hidden="true"></i><a href="#/">Home</a><a href="#/mine">The mine</a><a href="#/shares">Shares</a><a href="#/returns">Returns</a><a href="#/company">Company</a><a href="#/account" class="acc"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="8" r="4"/><path d="M4 21c1-5 4-7 8-7s7 2 8 7"/></svg><span>My account</span></a><a href="#/buy" class="mb">Buy shares</a></nav>
+  <a class="btn line buyb" href="#/buy">Buy shares</a>
+  <button class="btn gold tw" data-walk="free">3D walk</button>
+  <button id="menu" aria-expanded="false" aria-controls="nav" aria-label="Menu"><i></i><i></i></button>
+</header>
+
+<div id="journey">
+<section id="stage" aria-label="From gravel to gold, filmed at the plant">
+  <div id="win"></div>
+  <div id="pitch">
+    <div class="words"><h1>Walk the mine before you invest</h1>
+    <p>Aureus washes river gravel to find gold. The goal is to grow from 1 wash plant to 200 by 2030.</p>
+    <div class="row"><button class="btn gold enter" data-walk="free">Start the 3D walk</button><button class="quiet" data-film>Watch the film</button></div></div>
+    <nav class="facts" aria-label="At a glance"><a href="#/mine/where"><span>Location</span><b>Kadoma, Zimbabwe</b></a><a href="#/shares"><span>Shares</span><b id="f-price"></b></a><a href="#/returns"><span>Returns</span><b>See an example</b></a></nav>
+    <button class="pz" data-pause aria-pressed="false">Pause video</button>
+  </div>
+  <div id="chaps"></div>
+  <nav id="rail" aria-label="Steps"></nav>
+</section>
+</div>
+
+<main id="view" tabindex="-1"></main>
+
+<footer>
+  <div class="wrap cols">
+    <div><a class="logo" href="#/"><svg viewBox="0 0 40 36" aria-hidden="true"><path d="M2 3h36L20 34zM10 8h20L20 25z"/><path d="M16 12h8l-4 7z"/></svg><span>Aureus</span></a><p>Aureus Alliance Holdings (Pty) Ltd. Gold mining in Kadoma, Zimbabwe.</p></div>
+    <div><h2>Explore</h2><a href="#/mine">The mine</a><a href="#/mine/progress">Site photos</a><button data-walk="free">Walk the mine in 3D (prototype)</button></div>
+    <div><h2>Invest</h2><a href="#/shares">Shares and prices</a><a href="#/returns">Returns calculator</a><a href="#/company/documents">Documents</a></div>
+    <div><h2>Help</h2><a href="#/company/questions">Questions</a><a href="#/company/contact">Contact us</a><button data-pause aria-pressed="false">Pause video</button></div>
+  </div>
+  <div class="wrap risk"><p><b>Risk.</b> Mining shares can lose value and you could lose all the money you put in. Dividends depend on gold found, gold price, costs and plant uptime. They are not guaranteed. Nothing on this page is an offer or financial advice.</p><p>Presentation version, December 2026. Share phases, package prices and the expansion plan are as shown on aureus.africa on 22 December 2026. Other figures are samples. Photos and video were filmed on site.</p></div>
+</footer>
+
+<section id="walk" aria-label="3D walk prototype" hidden>
+  <div id="livebar"><p>Working prototype. Site layout estimated from drone footage, not to survey. Machine movement is an illustration.</p><button class="btn line" id="wfull">Full screen</button><button class="btn gold" id="leave">Back to the site</button></div>
+  <div id="live"></div>
+  <div id="wait" role="status"><div><svg class="tri" viewBox="0 0 40 36" aria-hidden="true"><path class="t0" d="M2 3h36L20 34z"/><path class="t1" id="waitp" pathLength="100" d="M2 3h36L20 34z"/></svg><strong>Opening the 3D walk</strong><span id="waitt">This can take a few seconds</span></div></div>
+</section>
+<div id="toast" role="status"></div>
+<script src="app.js?v=202612222018"></script>
+<script src="motion.js?v=202612222018"></script>
+</body>
+</html>
