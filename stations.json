@@ -89,5 +89,74 @@
   "video": "plant",
   "t0": 126,
   "t1": 168
+ },
+ {
+  "id": "pit",
+  "title": "Mining pit: progress since last visit",
+  "area": "pit",
+  "text": "The pit has been opened up much further than at the last visit. The grey gravel layer at the bottom is the layer being mined.",
+  "audio": "audio/pit.m4a",
+  "photos": [
+   "photos/hq/hq_10.jpg",
+   "photos/164.jpg",
+   "photos/184.jpg",
+   "photos/192.jpg",
+   "photos/195.jpg"
+  ],
+  "duration": 52,
+  "video": "pit",
+  "t0": 0,
+  "t1": 52
+ },
+ {
+  "id": "equipment",
+  "title": "What the operation needs",
+  "area": "pit",
+  "text": "One excavator serves the whole site. The plan calls for at least four excavators, bulldozers to move overburden, and around five dump trucks.",
+  "audio": "audio/equipment.m4a",
+  "photos": [
+   "photos/hq/hq_11.jpg",
+   "photos/233.jpg",
+   "photos/237.jpg",
+   "photos/147.jpg"
+  ],
+  "duration": 90,
+  "video": "pit",
+  "t0": 57,
+  "t1": 147
+ },
+ {
+  "id": "security",
+  "title": "Security and fencing",
+  "area": "pit",
+  "text": "Security has become more diligent, and fencing is going up around the site.",
+  "audio": "audio/security.m4a",
+  "photos": [
+   "photos/v1_d1_030.jpg",
+   "photos/v1_d1_053.jpg",
+   "photos/v1_d2_047.jpg",
+   "photos/v1_d1_031.jpg"
+  ],
+  "duration": 18,
+  "video": "pit",
+  "t0": 147,
+  "t1": 165
+ },
+ {
+  "id": "heaps",
+  "title": "Why processing speed matters",
+  "area": "pit",
+  "text": "Alluvial material is stockpiled in heaps. Heavy rain washes it, and because gold is heavy it can sink back into the ground if the material is left unprocessed for too long.",
+  "audio": "audio/heaps.m4a",
+  "photos": [
+   "photos/311.jpg",
+   "photos/326.jpg",
+   "photos/333.jpg",
+   "photos/334.jpg"
+  ],
+  "duration": 71,
+  "video": "pit",
+  "t0": 165,
+  "t1": 236
  }
 ]
